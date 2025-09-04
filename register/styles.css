@@ -1,0 +1,112 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo general del body */
+body {
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(to bottom right, #e0f2f1, #ffffff);
+  color: #333;
+  padding: 20px;
+}
+
+/* Contenedor del formulario */
+form {
+  max-width: 600px;
+  margin: auto;
+  background-color: #fefefe;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal */
+form p:first-of-type {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2e7d32; /* Verde montaña */
+  margin-bottom: 20px;
+}
+
+/* Etiquetas */
+label {
+  font-size: 1rem;
+  color: #0288d1; /* Azul tecnológico */
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+/* Radio y Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #0288d1;
+  margin-right: 8px;
+}
+
+/* Secciones de opciones */
+form p {
+  font-size: 1.1rem;
+  margin: 20px 0 10px;
+  color: #2e7d32;
+}
+
+/* Botón de envío */
+input[type="submit"] {
+  background-color: #0288d1;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #0277bd;
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+  form {
+    padding: 20px;
+  }
+
+  form p:first-of-type {
+    font-size: 1.5rem;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+  }
+}
+
+/* Alineación horizontal de radio y checkbox con sus etiquetas */
+input[type="radio"],
+input[type="checkbox"] {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+label[for] {
+  display: inline-block;
+  vertical-align: middle;
+  margin-bottom: 12px;
+}
